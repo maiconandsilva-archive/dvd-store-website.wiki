@@ -14,7 +14,8 @@ az login --use-device-code
 az group create --name "$RESOURCE_GROUP" --location "eastus"
 
 # Criar Key Vault
-az keyvault create --name "$SECRET_VAULT" --resource-group "$RESOURCE_GROUP" --location "$LOCATION"
+az keyvault create --name "$SECRET_VAULT" --resource-group "$RESOURCE_GROUP" \
+    --location "$LOCATION"
 
 # Criar service principal para autenticar no app
 # Copie a saída desse comando para as variáveis de ambiente citadas abaixo
@@ -25,7 +26,7 @@ az keyvault set-policy --name "$SECRET_VAULT" --spn "$AZURE_CLIENT_ID" \
     --secret-permissions set
 ```
 
-**Após executar o script acima, adicionar as variáveis de ambiente abaixo no arquivo _.env_ com a saída do comando `az ad sp create-for-rbac`** especificado acima.
+**Após executar o script acima, adicionar as variáveis de ambiente abaixo no arquivo _.env_ na raíz do projeto com a saída do comando `az ad sp create-for-rbac`** especificado acima.
 
 ```shell
 AZURE_CLIENT_ID="[Mudar com o valor do atributo AppId]"
