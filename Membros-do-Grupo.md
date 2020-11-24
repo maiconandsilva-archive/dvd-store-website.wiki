@@ -1,0 +1,8 @@
+- Maicon Mauricio - [GitHub](https://github.com/maiconandsilva) 
+- André Rodrigues - [GitHub](https://github.com/Andrerodrigues0018) 
+- Willian Barreto - [GitHub](https://github.com/WilliamBarretoH) 
+- Gabriel Costa   - [GitHub](https://github.com/c0sta) 
+- Raphael Victor  - [GitHub](https://github.com/raphariibeira) 
+- Gustavo Robert  - [GitHub](https://github.com/gu-robert) 
+- Pablo Gabriel   - [GitHub](https://github.com/PGabriel-MB) 
+- Mauro Toshiuki  - [GitHub](https://github.com/maurosakugawa) 
