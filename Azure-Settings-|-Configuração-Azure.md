@@ -28,8 +28,8 @@ az keyvault set-policy --name "$SECRET_VAULT" --spn "$AZURE_CLIENT_ID" \
 **Após executar o script acima adicionar as variáveis de ambiente abaixo no arquivo _.env_ com a saída do comando `az ad sp create-for-rbac`**
 
 ```shell
-AZURE_CLIENT_ID=[Mudar com o valor do atributo AppId]
-AZURE_CLIENT_SECRET=[Mudar com o valor do atributo Password]
-AZURE_TENANT_ID=[Mudar com o valor do atributo Tenant]
-SECRET_VAULT_URI=[Url do Vault]
+AZURE_CLIENT_ID="[Mudar com o valor do atributo AppId]"
+AZURE_CLIENT_SECRET="[Mudar com o valor do atributo Password]"
+AZURE_TENANT_ID="[Mudar com o valor do atributo Tenant]"
+SECRET_VAULT_URI="[Url do Vault]"
 ```
