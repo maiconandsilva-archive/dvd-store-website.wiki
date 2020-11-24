@@ -11,7 +11,7 @@ LOCATION=${3:-eastus}
 az login --use-device-code
 
 # Criar resource group
-az group create --name "$RESOURCE_GROUP" --location "eastus"
+az group create --name "$RESOURCE_GROUP" --location "$LOCATION"
 
 # Criar Key Vault
 az keyvault create --name "$SECRET_VAULT" --resource-group "$RESOURCE_GROUP" --location "$LOCATION"
