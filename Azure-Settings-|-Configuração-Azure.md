@@ -25,7 +25,7 @@ az keyvault set-policy --name "$SECRET_VAULT" --spn "$AZURE_CLIENT_ID" \
     --secret-permissions set
 ```
 
-**Após executar o script acima adicionar as variáveis de ambiente abaixo no arquivo _.env_ com a saída do comando `az ad sp create-for-rbac`**
+**Após executar o script acima, adicionar as variáveis de ambiente abaixo no arquivo _.env_ com a saída do comando `az ad sp create-for-rbac`** especificado acima.
 
 ```shell
 AZURE_CLIENT_ID="[Mudar com o valor do atributo AppId]"
