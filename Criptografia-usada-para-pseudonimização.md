@@ -4,7 +4,7 @@ Para cada usuário que requisita que sua conta seja deletada pelo sistema é ger
 
 Utiliza:
  
-- Cofre [Key Vault](https://azure.microsoft.com/en-us/services/key-vault/) da plataforma [Azure](https://azure.microsoft.com/)
+- Cofre de chaves criptográficas [Key Vault](https://azure.microsoft.com/en-us/services/key-vault/) da plataforma [Azure](https://azure.microsoft.com/)
 - Biblioteca Python [cryptography](https://cryptography.io/en/3.2.1/)
 - Algoritmo de criptografia [Fernet](https://cryptography.io/en/3.2.1/fernet/)
 
