@@ -1,4 +1,4 @@
-## Sumário da página<a name="top"></a>
+## 🗒️ Sobre o projeto<a name="top"></a>
 
 1. [Objetivos](#objetivos)
 2. [Abordagem](#abordagem)
