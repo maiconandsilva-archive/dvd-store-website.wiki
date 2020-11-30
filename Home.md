@@ -1,22 +1,16 @@
 # :abcd: Projeto Segurança da Informação 
 [![](https://img.shields.io/badge/python-v3.8-blue)](https://github.com/DevExpress/testcafe) ![](https://img.shields.io/badge/docker%20build-automated-066da5)
 
-## Sumário
+## Sumário<a name="top"></a>
 
 1. [Visão geral](#visao-geral)
 2. [Objetivos](#objetivos)
 3. [Abordagem](#abordagem)
-4. [Demonstração](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Demonstração-5º-sprint)
-5. [Inicialização](#inicializacao)
-6. [Processo de Desenvolvimento](#desenvolvimento)
-    1. [Sprint 1](#sprint1)
-    2. [Sprint 2](#sprint2)
-    3. [Sprint 3](#sprint3)
-    4. [Sprint 4](sprint4)
-    5. [Sprint 5](#sprint5)
-    6. [Sprint 6](#sprint6)
-7. [Fontes](#fontes)
-8. [Licença](#license)
+4. [Inicialização](#inicializacao)
+5. [Processo de Desenvolvimento](#desenvolvimento)
+6. [Fontes](#fontes)
+7. [Licença](#license)
+8. [Outras páginas da wiki](#outras-wiki)
 
 ## Visão geral<a name="visao-geral"></a>
 
@@ -71,53 +65,6 @@ url: http://127.0.0.1/signup
 Como framework de desenvolvimento dessa aplicação foi aplicada o Scrum - Metodologia Ágil de Desenvolvimento de softwares, e as entregas desse projeto foram
 divididas em sprints, e para controle dessas, foram utilizados ferramentas como o Nosso [Board no Trello](https://trello.com/b/PyOFWkYC/si) e também nossa Planilha de [BurnDown](https://docs.google.com/spreadsheets/d/1tDluxMUywgS5cD-ZQRGEMXdzJRsSD_wp/edit#gid=699714556).
 
-
-### Sprint 1<a name="sprint1"></a>
-
-**Destinada à pesquisas e à configuração inicial do projeto.**
-
-- [x] Inicialização do projeto.
-- [x] Configuração do ambiente em Docker (serviços de banco de dados e aplicação Flask)
-
-### Sprint 2<a name="sprint2"></a>
-
-**Destinada à criação de rotas e telas principais.**
-
-- [x] Exclusão de usuário com técnica de anonimização
-- [x] Rota de listagem dos dados dos clientes pós anonimização.
-
-### Sprint 3<a name="sprint3"></a>
-
-**Destinada à criação de rotas e telas para registro e autenticação.**
-
-- [x] Rota para criar conta, login e visualizar dados
-- [x] Rota de requisição para deletar conta de usuário (para anonimizar e pseudonimizar)
-
-### Sprint 4<a name="sprint4"></a>
-
-**Destinada à Pseudonimização dos dados do usuário/cliente através de requisição e criação de máscaras após requisição para deletar conta (anonimização com fim analítico).**
-
-- [x] Pseudonimização dos dados do usuário
-- [x] Aplicar máscaras para os campos e-mail e telefone
-- [x] Aplicar máscaras para visualização de dados pessoais na conta do usuário
-
-<a name="sprint5"></a>
-### [Sprint 5](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/1)
-
-_A partir da sprint 5 o gerenciamento das tarefas mudou para o [Kanban](https://github.com/maiconandsilva/LGPD-compliant-website/projects/1?fullscreen=true) e o [Milestones com Issues](https://github.com/maiconandsilva/LGPD-compliant-website/milestones) do Github._
-
-**Destinada à [revisão da documentação](https://github.com/maiconandsilva/LGPD-compliant-website/issues/5) e à funcionalidade de [solicitação de relatório](https://github.com/maiconandsilva/LGPD-compliant-website/issues/3).**
-
-- [Tarefas abertas](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/1)
-- [Tarefas fechadas](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/1?closed=1)
-
-### [Sprint 6<a name="sprint6"></a>](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/2)
-
-**Destinada à correção de bugs, implementação final de telas e demonstração do projeto.**
-
-- [Tarefas abertas](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/2)
-- [Tarefas fechadas](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/2?closed=1)
-
 ## :anchor: Fontes<a name="fontes"></a>
 
 - [Banco de dados Dell Store](https://linux.dell.com/dvdstore/) utilizado para anonimização.
@@ -126,3 +73,18 @@ _A partir da sprint 5 o gerenciamento das tarefas mudou para o [Kanban](https://
 
 Consulte o arquivo [LICENSE](LICENSE) para obter os direitos e limitações da licença (FATEC).
 
+### Outras páginas da wiki:<a name="outras-wiki"></a>
+
+* [Base de dados](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Base-de-dados)
+* [Configuração Azure](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Configuração-Azure)
+* [Criptografia usada para pseudonimização](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Criptografia-usada-para-pseudonimização)
+* [Demonstração](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Demonstração-5º-sprint)
+* [Dependências](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Dependências)
+* [Hash usada para senha](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Hash-usada-para-senha)
+* [Membros do Grupo](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Membros-do-Grupo)
+* [Rotas HTTP](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Rotas-HTTP)
+* [Sprints](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Sprints)
+* [Tecnologias usadas](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Tecnologias-usadas)
+
+
+#### :top: [Voltar ao sumário](#top)
