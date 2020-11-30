@@ -1,4 +1,3 @@
-- Biblioteca Python usada para criptografia: [cryptography](https://cryptography.io/en/3.2.1/)
+- Biblioteca Python utilizada para criptografia: [cryptography](https://cryptography.io/en/3.2.1/)
 - Algoritmo de criptografia simétrica usado: [Fernet](https://cryptography.io/en/3.2.1/fernet/) ([link da especificação](https://github.com/fernet/spec/blob/master/Spec.md));
-- Para cada usuário é gerada uma chave aleatória de 256 bits que é guardada externamente junto ao id do usuário;
-- Se possível, colocar explicação resumida no documento.
+- Para cada usuário é gerada uma chave aleatória de 256 bits que, em produção, é guardada junto ao id do usuário em um _cofre de chaves criptográficas_ em uma plataforma de SAAS (Software como Serviço em português) chamado de [Azure Key Vault](https://azure.microsoft.com/en-us/services/key-vault/);
