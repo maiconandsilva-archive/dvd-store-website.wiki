@@ -1,4 +1,3 @@
-# :abcd: Projeto Segurança da Informação 
 [![](https://img.shields.io/badge/python-v3.8-blue)](https://github.com/DevExpress/testcafe) ![](https://img.shields.io/badge/docker%20build-automated-066da5)
 
 ## Sumário<a name="top"></a>
