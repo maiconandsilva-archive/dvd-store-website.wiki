@@ -16,6 +16,10 @@ Já vou editar (MAICON AQUI)
 * [Sprints](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/1.1-Sprints)
 * [Base de dados](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Base-de-dados)
 * [Configuração Azure](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Configuração-Azure)
+
+**Imagem de exemplo:**
+
+![Exemplo](https://github.com/WilliamBarretoH/photos/blob/master/pseudo.jpeg)
 * [Criptografia usada para pseudonimização](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Criptografia-usada-para-pseudonimização)
 * [Demonstração 5º Sprint](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Demonstração-5º-sprint)
 * [Dependências](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Dependências)
