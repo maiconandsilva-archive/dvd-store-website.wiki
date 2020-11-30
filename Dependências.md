@@ -1,0 +1,13 @@
+#### Principais bibliotecas Python usadas
+
+| Biblioteca | Versão                               |
+|-------|--------------------------------------|
+| cryptography | 3.2.1 |
+| Flask     | 1.1.2                      |
+| Flask-SQLAlchemy    | 2.4.4 |
+| Flask-WTF | 0.14.3 |
+| Jinja2    | 2.11.2             |
+| psycopg2     | 2.8.6                  |
+| SQLAlchemy    | 1.3.19        |
+| SQLAlchemy-Utils | 0.36.8 |
+| WTForms-Alchemy | 0.17.0 |
