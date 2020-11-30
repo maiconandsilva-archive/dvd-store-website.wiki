@@ -13,4 +13,4 @@
 ![MER](https://user-images.githubusercontent.com/64911189/100558301-9dd93480-328c-11eb-8886-85e170e5eaeb.png)
 
 ## Fontes
- - [Base dedos dellstore](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/1.-Projeto-Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o#anchor-fontes)
+Veja nossas [fontes para o banco dados na página do projeto](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/1.-Projeto-Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o#anchor-fontes)
