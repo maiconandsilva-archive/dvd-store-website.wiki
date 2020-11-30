@@ -1,4 +1,4 @@
-Para cada usuário que requisita que sua conta seja deletada pelo sistema é gerada uma chave aleatória de 256 bits (32 bytes) que, em produção, é guardada junto ao id do usuário em um _cofre de chaves criptográficas_ em uma plataforma de SAAS (Software como Serviço em português) chamado de [Azure Key Vault](https://azure.microsoft.com/en-us/services/key-vault/)
+Para cada usuário que requisita que sua conta seja deletada pelo sistema é gerada uma chave aleatória de 256 bits (32 bytes), que em produção é guardada junto ao id do usuário em um _cofre de chaves criptográficas_ em uma plataforma de SAAS (Software como Serviço em português) chamado de [Azure Key Vault](https://azure.microsoft.com/en-us/services/key-vault/)
 
 - Biblioteca Python utilizada para criptografia: [cryptography](https://cryptography.io/en/3.2.1/)
 - Algoritmo de criptografia simétrica usado: [Fernet](https://cryptography.io/en/3.2.1/fernet/) ([link da especificação](https://github.com/fernet/spec/blob/master/Spec.md))
