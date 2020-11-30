@@ -1,7 +1,7 @@
 ## Sumário<a name="top"></a>
 
-1. [Sobre o projeto](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/1.-Projeto-Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o)
-2. [Sprints](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/1.1-Sprints)
+1. [Sobre o projeto](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/1.-Sobre-o-projeto)
+2. [Sprints](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/2.-Sprints)
     1. [Demonstração 5º Sprint](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/2.1-Demonstração-5º-sprint)
 3. [Tecnologias usadas](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/3.-Tecnologias-usadas)
 4. [Base de dados](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/4.-Base-de-dados)
