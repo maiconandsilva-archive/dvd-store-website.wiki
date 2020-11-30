@@ -9,7 +9,7 @@
 ![MER2](https://user-images.githubusercontent.com/64911189/100558302-9e71cb00-328c-11eb-886a-c2d755720337.png)
 
 
-### Isolatedstore (Banco de dados isolada)
+### Isolatedstore (Banco de dados isolado)
 ![MER](https://user-images.githubusercontent.com/64911189/100558301-9dd93480-328c-11eb-8886-85e170e5eaeb.png)
 
 ## Fontes
