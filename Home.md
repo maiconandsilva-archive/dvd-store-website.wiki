@@ -6,8 +6,7 @@
 1. [Visão geral](#visao-geral)
 2. [Objetivos](#objetivos)
 3. [Abordagem](#abordagem)
-	1. [Imagem de exemplo](#imagem-exemplo)
-4. [Demonstração](#demonstracao)
+4. [Demonstração](https://github.com/maiconandsilva/LGPD-compliant-website/wiki/Demonstração-5º-sprint)
 5. [Inicialização](#inicializacao)
 6. [Processo de Desenvolvimento](#desenvolvimento)
     1. [Sprint 1](#sprint1)
@@ -45,7 +44,7 @@ Essa lei surge com a finalidade de proteger direitos fundamentais como:
 
 - Seguindo um conceito para maior segurança dos dados, nesse projeto foi feito uma pseudonimização na base de dados, que consiste em separar dados sensíveis do cliente dos dados de estatísticas para a empresa, armazenando-os em bancos diferentes resultando em mais segurança na base de dados dos clientes, pois o mesmo conta com criptografia AES.
 
-**Imagem de exemplo:**<a name="imagem-exemplo"></a>
+**Imagem de exemplo:**
 
 ![Exemplo](https://github.com/WilliamBarretoH/photos/blob/master/pseudo.jpeg)
 
