@@ -1,6 +1,6 @@
 ## Scripts SQL usados no projeto
 
-- [dellstore.sql (principal)](https://gist.githubusercontent.com/maiconandsilva/a12d990d3ff7f3f966eb325015ef7550/raw/3f6bda85a35161bd881725bf29411965f8187803/dellstore.sql)
+- [dellstore.sql (principal)](https://gist.githubusercontent.com/maiconandsilva/a12d990d3ff7f3f966eb325015ef7550/raw/3f6bda85a35161bd881725bf29411965f8187803/dellstore.sql) — _usado para carga de dados_
 - [customer_personal_info.sql (isolatedstore)](https://gist.githubusercontent.com/maiconandsilva/ef9e67bfebcb24a8b5bfe16d5c89d3ba/raw/customer_personal_info.sql)
 
 ## Modelos Entidade Relacionamento (MER)
