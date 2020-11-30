@@ -1,7 +1,7 @@
-## Scripts SQL usados no projeto:
+## Scripts SQL usados no projeto
 
 - [dellstore.sql (principal)](https://gist.githubusercontent.com/maiconandsilva/a12d990d3ff7f3f966eb325015ef7550/raw/3f6bda85a35161bd881725bf29411965f8187803/dellstore.sql)
-- [customer_personal_info.sql (base de dados isolada com dados pessoais do cliente pseudonimizado)](https://gist.githubusercontent.com/maiconandsilva/ef9e67bfebcb24a8b5bfe16d5c89d3ba/raw/customer_personal_info.sql)
+- [customer_personal_info.sql (isolatedstore)](https://gist.githubusercontent.com/maiconandsilva/ef9e67bfebcb24a8b5bfe16d5c89d3ba/raw/customer_personal_info.sql)
 
 ## Modelos Entidade Relacionamento (MER)
 
@@ -9,7 +9,7 @@
 ![MER2](https://user-images.githubusercontent.com/64911189/100558302-9e71cb00-328c-11eb-886a-c2d755720337.png)
 
 
-### Isolatedstore (Banco de dados isolado)
+### Isolatedstore (base de dados isolada com dados pessoais do cliente pseudonimizado)
 ![MER](https://user-images.githubusercontent.com/64911189/100558301-9dd93480-328c-11eb-8886-85e170e5eaeb.png)
 
 ## Fontes
