@@ -2,12 +2,19 @@
 
 Para cada usuário que requisita que sua conta seja deletada pelo sistema é gerada uma chave aleatória de 256 bits (32 bytes), que em produção é armazenada em texto no formato [base64](https://en.wikipedia.org/wiki/Base64) junto ao id do usuário em um _cofre de chaves criptográficas_ de uma plataforma SAAS (Software como Serviço em português). Com esses cofres em nuvem é possível controlar o acesso às chaves de forma facilitada e com segurança.
 
-- O cofre utilizado foi o [Key Vault](https://azure.microsoft.com/en-us/services/key-vault/) da plataforma [Azure](https://azure.microsoft.com/)
-- A Biblioteca Python utilizada para criptografia: [cryptography](https://cryptography.io/en/3.2.1/)
-- Algoritmo de criptografia utilizado: [Fernet](https://cryptography.io/en/3.2.1/fernet/)
+Utiliza:
+ 
+- Cofre [Key Vault](https://azure.microsoft.com/en-us/services/key-vault/) da plataforma [Azure](https://azure.microsoft.com/)
+- Biblioteca Python [cryptography](https://cryptography.io/en/3.2.1/)
+- Algoritmo de criptografia [Fernet](https://cryptography.io/en/3.2.1/fernet/)
 
 ### 🔑 Algoritmo Fernet
 
-Fernet é um algoritmo de criptografia simétrica que recebe uma chave de 256 bits no formato base64
+Fernet é um algoritmo de criptografia simétrica que recebe como argumento uma chave de 256 bits no formato base64. 
+
+Utiliza:
+- AES 128 em modo CBC
+- Utiliza PKC7 padding
+- Vetores de inicialização de são gerados randomicamente
 
 Para mais detalhes acesse o [link da especificação](https://github.com/fernet/spec/blob/master/Spec.md) completa em inglês.
