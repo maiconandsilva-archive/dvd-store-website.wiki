@@ -1,6 +1,6 @@
 ### 🔐 Processo
 
-Para cada usuário que requisita que sua conta seja deletada pelo sistema é gerada uma chave aleatória de 256 bits (32 bytes), que em produção é armazenada junto ao id do usuário em um _cofre de chaves criptográficas_ de uma plataforma SAAS (Software como Serviço em português). A chave é armazenada em texto no formato [base64](https://en.wikipedia.org/wiki/Base64)
+Para cada usuário que requisita que sua conta seja deletada pelo sistema é gerada uma chave aleatória de 256 bits (32 bytes), que em produção é armazenada junto ao id do usuário em um _cofre de chaves criptográficas_ de uma plataforma SAAS (Software como Serviço em português). A chave é armazenada em texto no formato [base64](https://en.wikipedia.org/wiki/Base64).
 
 - O cofre utilizado foi o [Key Vault](https://azure.microsoft.com/en-us/services/key-vault/) da plataforma [Azure](https://azure.microsoft.com/)
 - A Biblioteca Python utilizada para criptografia: [cryptography](https://cryptography.io/en/3.2.1/)
