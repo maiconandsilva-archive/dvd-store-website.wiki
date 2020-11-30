@@ -3,12 +3,14 @@ Através da biblioteca Python [Passlib](https://passlib.readthedocs.io/en/stable
 
 - Utiliza SHA512 HMAC
 - O tamanho da Hash gerada é de 512 bits (64 bytes)
-- Todo hash é gerado com salt
+- Utiliza salt, e o gera aleatoriamente se o argumento não for passado
+
+Acesse o [link](https://passlib.readthedocs.io/en/stable/lib/passlib.hash.pbkdf2_digest.html) para mais detalhes sobre o algoritmo PBKDF2.
 
 ## 🔢 Banco de dados
 
 - A chave é armazenada no tipo BYTEA do Postgre
-- O formato armazenado é _$[algoritmo]$[numero de iterações da ]$[salt]$[hash]_ onde substituem-se as expressões com colchetes com suas respectivas variáveis identificadas pelo próprio nome
+- O formato armazenado é `$[algoritmo]$[numero de iterações de hash]$[salt base 64]$[hash ou checksum (saída do algoritmo)]$` onde substituem-se as expressões com colchetes com suas respectivas variáveis identificadas pelo próprio nome
 
 #### Exemplo:
 
