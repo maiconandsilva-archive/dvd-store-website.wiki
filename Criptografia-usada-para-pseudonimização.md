@@ -13,8 +13,8 @@ Utiliza:
 Fernet é um algoritmo de criptografia simétrica que recebe como argumento uma chave de 256 bits no formato base64. 
 
 Utiliza:
-- AES 128 em modo CBC
-- Padding PKC7
-- Vetores de inicialização de são gerados randomicamente
+- AES 128 em modo CBC para a criptografia de chave com Padding PKC7
+- Vetores de inicialização de são gerados randomicamente, se não providos
+- HMAC usando SHA256 para pré-validação do token (dado criptografado) com a chave provida
 
 Para mais detalhes acesse o [link da especificação](https://github.com/fernet/spec/blob/master/Spec.md) completa em inglês.
