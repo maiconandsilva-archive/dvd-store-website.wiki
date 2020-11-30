@@ -1,0 +1,4 @@
+- Biblioteca Python usada para criptografia: [cryptography](https://cryptography.io/en/3.2.1/)
+- Algoritmo de criptografia simétrica usado: [Fernet](https://cryptography.io/en/3.2.1/fernet/) ([link da especificação](https://github.com/fernet/spec/blob/master/Spec.md));
+- Para cada usuário é gerada uma chave aleatória de 256 bits que é guardada externamente junto ao id do usuário;
+- Se possível, colocar explicação resumida no documento.
