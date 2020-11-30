@@ -1,3 +1,12 @@
+## :cd: Dependências
+
+Esta versão requer o Docker e Docker-Compose. Se você está utilizando o Windows [clique aqui](https://docs.docker.com/docker-for-windows/install/).
+
+``` bash
+docker-compose version 1.27.4
+Docker version 19.03.13
+```
+
 #### Principais bibliotecas Python usadas
 
 | Biblioteca | Versão                               |
