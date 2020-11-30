@@ -14,7 +14,7 @@ Fernet é um algoritmo de criptografia simétrica que recebe como argumento uma 
 
 Utiliza:
 - AES 128 em modo CBC
-- Utiliza PKC7 padding
+- Padding PKC7
 - Vetores de inicialização de são gerados randomicamente
 
 Para mais detalhes acesse o [link da especificação](https://github.com/fernet/spec/blob/master/Spec.md) completa em inglês.
