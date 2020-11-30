@@ -111,7 +111,7 @@ _A partir da sprint 5 o gerenciamento das tarefas mudou para o [Kanban](https://
 - [Tarefas abertas](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/1)
 - [Tarefas fechadas](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/1?closed=1)
 
-### [Sprint 6]<a name="sprint6"></a>(https://github.com/maiconandsilva/LGPD-compliant-website/milestone/2)
+### [Sprint 6<a name="sprint6">]</a>(https://github.com/maiconandsilva/LGPD-compliant-website/milestone/2)
 
 **Destinada à correção de bugs, implementação final de telas e demonstração do projeto.**
 
