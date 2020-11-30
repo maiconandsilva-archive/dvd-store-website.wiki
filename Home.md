@@ -102,7 +102,8 @@ divididas em sprints, e para controle dessas, foram utilizados ferramentas como 
 - [x] Aplicar máscaras para os campos e-mail e telefone
 - [x] Aplicar máscaras para visualização de dados pessoais na conta do usuário
 
-### [Sprint 5]<a name="sprint5"></a>(https://github.com/maiconandsilva/LGPD-compliant-website/milestone/1)
+<a name="sprint5"></a>
+### [Sprint 5](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/1)
 
 _A partir da sprint 5 o gerenciamento das tarefas mudou para o [Kanban](https://github.com/maiconandsilva/LGPD-compliant-website/projects/1?fullscreen=true) e o [Milestones com Issues](https://github.com/maiconandsilva/LGPD-compliant-website/milestones) do Github._
 
@@ -111,7 +112,7 @@ _A partir da sprint 5 o gerenciamento das tarefas mudou para o [Kanban](https://
 - [Tarefas abertas](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/1)
 - [Tarefas fechadas](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/1?closed=1)
 
-### [Sprint 6<a name="sprint6">]</a>(https://github.com/maiconandsilva/LGPD-compliant-website/milestone/2)
+### [Sprint 6<a name="sprint6"></a>](https://github.com/maiconandsilva/LGPD-compliant-website/milestone/2)
 
 **Destinada à correção de bugs, implementação final de telas e demonstração do projeto.**
 
