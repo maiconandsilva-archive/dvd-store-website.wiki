@@ -1,7 +1,7 @@
 Nome | Github | Linkedin
 -----|-----------|---------
-Maicon Mauricio | [Acessar](https://github.com/maiconandsilva) 
-André Rodrigues | [Acessar](https://github.com/Andrerodrigues0018) 
+Maicon Mauricio | [Acessar](https://github.com/maiconandsilva) | [Acessar](#)
+André Rodrigues | [Acessar](https://github.com/Andrerodrigues0018) | [Acessar](https://www.linkedin.com/in/andre-rodrigues-dnc/)
 Willian Barreto | [Acessar](https://github.com/WilliamBarretoH) | [Acessar](https://www.linkedin.com/in/william-barreto-a8a1511a6/)
 Gabriel Costa  | [Acessar](https://github.com/c0sta) | [Acessar](https://www.linkedin.com/mwlite/in/gabriel-costa-0761a2166)
 Raphael Victor  | [Acessar](https://github.com/raphariibeira) | [Acessar](https://www.linkedin.com/in/raphael-victor-ribeira-de-paula-3a899a139/)
