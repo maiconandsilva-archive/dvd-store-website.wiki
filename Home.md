@@ -40,7 +40,7 @@ Como framework de desenvolvimento dessa aplicação foi aplicada o Scrum - Metod
 
 ## :anchor: Fontes<a name="fontes"></a>
 
-- [Banco de dados Dell Store](https://linux.dell.com/dvdstore/) utilizado para anonimização.
+- [Banco de dados Dell Store](https://linux.dell.com/dvdstore/) utilizado como base para o projeto.
 
 ## :lock: Licença<a name="license"></a>
 
