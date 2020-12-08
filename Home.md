@@ -32,6 +32,8 @@ Para maior segurança dos dados, nesse projeto foi aplicado um processo de pseud
 
 Como framework de desenvolvimento dessa aplicação foi aplicada o Scrum - Metodologia Ágil de Desenvolvimento de softwares, e as entregas desse projeto foram divididas em sprints, e para controle dessas, foram utilizados ferramentas como o Nosso [Board no Trello](https://trello.com/b/PyOFWkYC/si) e também nossa Planilha de [BurnDown](https://docs.google.com/spreadsheets/d/1tDluxMUywgS5cD-ZQRGEMXdzJRsSD_wp/edit#gid=699714556). Para as nossas Sprints foi acordado entre os membros do grupo que cada um ponto significaria 1 hora de trabalho do grupo e cada sprint teria dias trabalhados, três para cada semana, cada dia com duração de duas horas. Essas métricas podem variar conforme a disponibilidade de tempo de cada membro.
 
+_A partir da sprint 5 o gerenciamento das tarefas mudou para o [Kanban](https://github.com/maiconandsilva/LGPD-compliant-website/projects/1?fullscreen=true) e o [Milestones com Issues](https://github.com/maiconandsilva/LGPD-compliant-website/milestones) do Github._
+
 ## :anchor: Fontes<a name="fontes"></a>
 
 - [Banco de dados Dell Store](https://linux.dell.com/dvdstore/) utilizado como base para o projeto.
