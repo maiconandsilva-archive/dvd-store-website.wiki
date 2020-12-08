@@ -26,13 +26,7 @@ Essa lei surge com a finalidade de proteger direitos fundamentais como:
 
 > Estudo de caso sobre Anonimização de Dados sensíveis dos clientes da Dell Store usando [PostgreSQL](https://www.postgresql.org/) 
 
-- Seguindo um conceito para maior segurança dos dados, nesse projeto foi feito uma pseudonimização na base de dados, que consiste em separar dados sensíveis do cliente dos dados de estatísticas para a empresa, armazenando-os em bancos diferentes resultando em mais segurança na base de dados dos clientes, pois o mesmo conta com criptografia AES.
-
-- Com isso e possível acessar e alterar dados estatísticos sem a necessidade de violar a privacidade dos clientes. 
-
-- Pensando também na exclusão dos dados de um cliente, realizamos uma anonimização, facilitando essa requisição. Quando o mesmo a solicita, desvinculamos ou eliminamos dados que possam identificar um titular desses dados.
-
-
+- Para maior segurança dos dados, nesse projeto foi aplicado um processo de pseudonimização na base de dados, que consiste em separar dados sensíveis e associáveis diretamente ao cliente de dados mais generalizados, não associáveis diretamente ao cliente, usados para estatísticas pela empresa. Os dados pessoais e não pessoais são armazenados em bancos de dados diferentes resultando em mais segurança para os dados pessoais clientes. Os bancos são isolados, permitindo acesso somente dos usuários que realmente necessitam, o banco com os dados pessoais conta com criptografia simétrica onde a chave é guardada em um cofre de chaves criptográficas separadamente. Esse processo abre a possibilidade de acessar e alterar dados estatísticos sem a necessidade de violar a privacidade dos clientes. 
 
 ## :gear: Processo de Desenvolvimento<a name="desenvolvimento"></a>
 
